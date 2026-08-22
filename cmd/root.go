@@ -19,5 +19,6 @@ func Execute() {
 }
 
 func init() {
-	rootCmd.Flags().BoolP("help", "h", false, "Help message for toggle")
+	rootCmd.AddCommand(versionCmd)
+	rootCmd.Flags().BoolP("help", "h", false, "Help for all oth commands")
 }
